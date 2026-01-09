@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  tokenvault:
+    build: .
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npx hardhat test

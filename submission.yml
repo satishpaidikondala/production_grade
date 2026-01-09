@@ -1,0 +1,9 @@
+version: 1.0.0
+setup:
+  - npm install
+test:
+  - npx hardhat test
+verify:
+  - npx hardhat run scripts/deploy-v1.js
+  - npx hardhat run scripts/upgrade-to-v2.js
+  - npx hardhat run scripts/upgrade-to-v3.js
